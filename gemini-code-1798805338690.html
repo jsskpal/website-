@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAYAN — Upcycled Denim & Custom Bags</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            denim: {
+              DEFAULT: '#0F3D5E',
+              dark: '#09273D',
+              light: '#3E6B89',
+              wash: '#6F96B3'
+            },
+            eco: {
+              DEFAULT: '#2E5A27',
+              light: '#477D3E',
+              soft: '#E4EFE2'
+            },
+            cream: {
+              DEFAULT: '#F5F2EB',
+              dark: '#EAE4D7'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            script: ['"Caveat"', 'cursive']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .denim-texture {
+      background-color: #0F3D5E;
+      background-image:
+        repeating-linear-gradient(45deg, rgba(255,255,255,0.04) 0px, rgba(255,255,255,0.04) 2px, transparent 2px, transparent 6px),
+        repeating-linear-gradient(-45deg, rgba(0,0,0,0.08) 0px, rgba(0,0,0,0.08) 2px, transparent 2px, transparent 6px);
+    }
+    .stitch-border {
+      border: 2px dashed rgba(255, 255, 255, 0.45);
+    }
+  </style>
+</head>
+<body class="bg-cream text-slate-800 font-sans antialiased selection:bg-denim selection:text-white">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur border-b border-denim/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <!-- Geometric MAYAN Monogram Logo -->
+        <div class="w-11 h-11 rounded-xl denim-texture flex items-center justify-center shadow-md group-hover:scale-105 transition">
+          <svg viewBox="0 0 64 64" class="w-8 h-8" fill="none">
+            <path d="M10 52V14L32 32L54 14V52" stroke="#F5F2EB" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M20 46L32 24L44 46" stroke="#8BC34A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M24 38H40" stroke="#F5F2EB" stroke-width="3.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="block text-xl font-extrabold tracking-widest text-denim leading-none">MAYAN</span>
+          <span class="block text-[11px] font-medium text-eco tracking-wide mt-0.5">Second Life Denim</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-700">
+        <a href="#story" class="hover:text-denim transition">Our Story</a>
+        <a href="#catalogue" class="hover:text-denim transition">Ready-Made</a>
+        <a href="#customizer" class="hover:text-denim transition">Live Customizer</a>
+        <a href="#circular" class="hover:text-eco transition">BYOJ &amp; Donate Denim</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="#customizer" class="bg-denim hover:bg-denim-dark text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-full shadow-sm transition">
+          Build Your Bag
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden py-14 lg:py-20 border-b border-denim/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 bg-eco-soft text-eco px-3.5 py-1.5 rounded-full text-xs font-bold tracking-wide uppercase">
+          <span>♻️ Circular Fashion Initiative</span>
+          <span>•</span>
+          <span>100% Upcycled Denim</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-denim leading-tight">
+          You Are The Reason Behind <span class="text-eco underline decoration-wavy decoration-eco/40">My Second Life.</span>
+        </h1>
+
+        <p class="font-script text-2xl sm:text-3xl text-denim-light">
+          “Carry Creativity, Not Waste — From Old Jeans to New Purpose.”
+        </p>
+
+        <p class="text-slate-600 text-base sm:text-lg max-w-2xl leading-relaxed">
+          MAYAN transforms discarded denim garments into handcrafted, personalized bags and stationery pouches—empowering local women artisans while diverting textile waste from landfills.
+        </p>
+
+        <div class="flex flex-wrap gap-3.5 pt-2">
+          <a href="#customizer" class="bg-denim hover:bg-denim-dark text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-denim/20 transition flex items-center gap-2">
+            <span>Customize Your Bag</span>
+            <span>→</span>
+          </a>
+          <a href="#circular" class="bg-eco hover:bg-eco-light text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-eco/20 transition">
+            Sell / Donate Old Denim
+          </a>
+        </div>
+
+        <!-- Live Eco-Impact Metrics -->
+        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-denim/15 max-w-xl">
+          <div>
+            <p class="text-2xl sm:text-3xl font-extrabold text-denim">1–2 kg</p>
+            <p class="text-xs text-slate-600 font-medium">Textile waste saved per bag</p>
+          </div>
+          <div>
+            <p class="text-2xl sm:text-3xl font-extrabold text-eco">2,000+ L</p>
+            <p class="text-xs text-slate-600 font-medium">Water conserved vs. new denim</p>
+          </div>
+          <div>
+            <p class="text-2xl sm:text-3xl font-extrabold text-denim">20% Off</p>
+            <p class="text-xs text-slate-600 font-medium">With Bring-Your-Own-Jeans</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Brand Visual Card -->
+      <div class="lg:col-span-5">
+        <div class="relative bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-denim/10">
+          <div class="denim-texture rounded-2xl p-6 text-white stitch-border text-center space-y-4">
+            <div class="w-20 h-20 mx-auto bg-cream rounded-2xl flex items-center justify-center shadow-inner">
+              <svg viewBox="0 0 64 64" class="w-14 h-14" fill="none">
+                <path d="M10 52V14L32 32L54 14V52" stroke="#0F3D5E" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M20 46L32 24L44 46" stroke="#2E5A27" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <h2 class="text-3xl font-extrabold tracking-[0.25em]">MAYAN</h2>
+              <p class="text-xs text-cream/80 mt-1">Reimagined • Recreated • Reused</p>
+            </div>
+            <div class="grid grid-cols-5 gap-1.5 pt-2 text-left">
+              <div class="bg-white/10 rounded-lg p-2 text-center">
+                <span class="block text-lg font-extrabold text-lime-300">M</span>
+                <span class="text-[10px] block">Mindful</span>
+              </div>
+              <div class="bg-white/10 rounded-lg p-2 text-center">
+                <span class="block text-lg font-extrabold text-lime-300">A</span>
+                <span class="text-[10px] block">Artistic</span>
+              </div>
+              <div class="bg-white/10 rounded-lg p-2 text-center">
+                <span class="block text-lg font-extrabold text-lime-300">Y</span>
+                <span class="text-[10px] block">Youthful</span>
+              </div>
+              <div class="bg-white/10 rounded-lg p-2 text-center">
+                <span class="block text-lg font-extrabold text-lime-300">A</span>
+                <span class="text-[10px] block">Adaptive</span>
+              </div>
+              <div class="bg-white/10 rounded-lg p-2 text-center">
+                <span class="block text-lg font-extrabold text-lime-300">N</span>
+                <span class="text-[10px] block">Nature</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-5 flex items-center justify-between text-xs text-slate-600 bg-cream rounded-xl px-4 py-3">
+            <span class="font-semibold text-denim">🌱 Zero Virgin Fabric Used</span>
+            <span class="font-bold text-eco">Handcrafted with Care</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Circular Value Chain / Story -->
+  <section id="story" class="py-14 bg-white border-b border-denim/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-eco">How MAYAN Works</span>
+        <h2 class="text-3xl font-extrabold text-denim mt-1">Our Two-Way Circular Model</h2>
+        <p class="text-sm text-slate-600 mt-2">
+          We collect unused denim from communities and customers, sanitize and sort every panel, and partner with skilled women artisans to hand-stitch and hand-paint bespoke bags.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="bg-cream rounded-2xl p-5 border border-denim/10">
+          <div class="w-10 h-10 rounded-xl bg-denim text-white font-bold flex items-center justify-center mb-3">01</div>
+          <h3 class="font-bold text-denim text-base">Denim Collection &amp; BYOJ</h3>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            Sourced through community clothing drives or contributed directly by customers via our Bring-Your-Own-Jeans program.
+          </p>
+        </div>
+        <div class="bg-cream rounded-2xl p-5 border border-denim/10">
+          <div class="w-10 h-10 rounded-xl bg-eco text-white font-bold flex items-center justify-center mb-3">02</div>
+          <h3 class="font-bold text-denim text-base">Artisan Handcrafting</h3>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            Cut and stitched by skilled local housewives and home-based artisans, creating flexible income and dignified craftsmanship.
+          </p>
+        </div>
+        <div class="bg-cream rounded-2xl p-5 border border-denim/10">
+          <div class="w-10 h-10 rounded-xl bg-denim text-white font-bold flex items-center justify-center mb-3">03</div>
+          <h3 class="font-bold text-denim text-base">Custom Art &amp; Trims</h3>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            Personalized with fabric-safe hand painting, mandala motifs, embroidery, lace borders, and durable eco-hardware.
+          </p>
+        </div>
+        <div class="bg-cream rounded-2xl p-5 border border-denim/10">
+          <div class="w-10 h-10 rounded-xl bg-eco text-white font-bold flex items-center justify-center mb-3">04</div>
+          <h3 class="font-bold text-denim text-base">Impact Packaging</h3>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            Delivered in a reusable cotton pouch with an impact card showing exact textile waste diverted from landfills.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ready-Made Catalogue Showcase -->
+  <section id="catalogue" class="py-16 border-b border-denim/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-eco">Ready-to-Ship &amp; Tiered Pricing</span>
+          <h2 class="text-3xl font-extrabold text-denim mt-1">Signature Upcycled Collection</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-600 max-w-md">
+          Student-friendly pricing tiers (Basic, Standard &amp; Premium). Click any item to load its base into the live customizer.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Card 1: Pencil Bag -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-denim/10 flex flex-col">
+          <div class="h-44 bg-cream-dark flex items-center justify-center p-4 relative">
+            <span class="absolute top-3 left-3 bg-eco text-white text-[10px] font-bold px-2.5 py-1 rounded-full">Student Favorite</span>
+            <svg viewBox="0 0 220 110" class="w-44 h-24">
+              <rect x="20" y="25" width="180" height="60" rx="14" fill="#1B4F72" stroke="#09273D" stroke-width="3"/>
+              <line x1="28" y1="36" x2="192" y2="36" stroke="#D4AF37" stroke-width="3" stroke-dasharray="4 3"/>
+              <rect x="165" y="31" width="12" height="10" rx="2" fill="#E5E7EB"/>
+              <rect x="40" y="52" width="44" height="16" rx="4" fill="#F5F2EB"/>
+              <text x="62" y="63" font-size="8" font-weight="bold" fill="#0F3D5E" text-anchor="middle">MAYAN</text>
+            </svg>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start">
+                <h3 class="font-bold text-denim text-lg">Classic Pencil Case</h3>
+                <span class="font-extrabold text-eco text-base">৳120–200</span>
+              </div>
+              <p class="text-xs text-slate-500 mt-1">20 × 8 cm • 1–3 Compartments • Recycled Denim</p>
+              <p class="text-xs text-slate-600 mt-2.5">Available in Basic (৳120), Standard Custom (৳150), and Premium Embroidered (৳200).</p>
+            </div>
+            <button onclick="loadPreset('pencil')" class="mt-4 w-full py-2.5 rounded-xl bg-cream hover:bg-denim hover:text-white text-denim font-bold text-xs transition">
+              Customize This Style →
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 2: Embellished Flap Crossbody (With Front/Back Toggle) -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-denim/10 flex flex-col">
+          <div class="h-44 bg-cream-dark flex items-center justify-center p-4 relative">
+            <button onclick="toggleFlapView()" id="flapViewBtn" class="absolute top-3 right-3 bg-denim text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow hover:bg-eco transition">
+              Front View ↻
+            </button>
+            <svg id="flapPreviewSvg" viewBox="0 0 180 140" class="w-36 h-28">
+              <!-- Bag Body -->
+              <rect x="30" y="25" width="120" height="95" rx="18" fill="#2E5B88" stroke="#CBD5E1" stroke-width="4" stroke-dasharray="5 3"/>
+              <!-- Flap -->
+              <path d="M30 40 Q90 85 150 40 L150 28 Q90 22 30 28 Z" fill="#1E4268" stroke="#E2E8F0" stroke-width="3" stroke-dasharray="4 2"/>
+              <!-- Flower Brooch -->
+              <circle cx="90" cy="54" r="9" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+              <circle cx="90" cy="54" r="3.5" fill="#78350F"/>
+              <!-- Sequins -->
+              <circle cx="55" cy="96" r="4" fill="#E2E8F0"/>
+              <circle cx="78" cy="96" r="4" fill="#E2E8F0"/>
+              <circle cx="102" cy="96" r="4" fill="#E2E8F0"/>
+              <circle cx="125" cy="96" r="4" fill="#E2E8F0"/>
+            </svg>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start">
+                <h3 class="font-bold text-denim text-lg">Lace &amp; Sequin Flap Bag</h3>
+                <span class="font-extrabold text-eco text-base">৳320</span>
+              </div>
+              <p class="text-xs text-slate-500 mt-1">25 × 18 cm • Scalloped Lace Trim • Metal Chain</p>
+              <p class="text-xs text-slate-600 mt-2.5">Hand-embellished recycled denim crossbody with floral button clasp.</p>
+            </div>
+            <button onclick="loadPreset('handbag')" class="mt-4 w-full py-2.5 rounded-xl bg-cream hover:bg-denim hover:text-white text-denim font-bold text-xs transition">
+              Customize This Style →
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 3: Everyday Denim Tote -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-denim/10 flex flex-col">
+          <div class="h-44 bg-cream-dark flex items-center justify-center p-4 relative">
+            <span class="absolute top-3 left-3 bg-denim text-white text-[10px] font-bold px-2.5 py-1 rounded-full">Bestseller</span>
+            <svg viewBox="0 0 180 150" class="w-36 h-32">
+              <path d="M62 45 C62 15, 118 15, 118 45" fill="none" stroke="#0F3D5E" stroke-width="6" stroke-linecap="round"/>
+              <rect x="42" y="45" width="96" height="90" rx="8" fill="#0F3D5E"/>
+              <rect x="64" y="68" width="52" height="36" rx="4" fill="#1B527A" stroke="#93C5FD" stroke-width="1.5" stroke-dasharray="3 2"/>
+              <text x="90" y="90" font-size="10" font-weight="bold" fill="#F5F2EB" text-anchor="middle">MAYAN</text>
+            </svg>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start">
+                <h3 class="font-bold text-denim text-lg">Everyday Denim Tote</h3>
+                <span class="font-extrabold text-eco text-base">৳380</span>
+              </div>
+              <p class="text-xs text-slate-500 mt-1">35 × 40 cm • Reinforced Handles • Outer Pocket</p>
+              <p class="text-xs text-slate-600 mt-2.5">Heavy-duty upcycled jeans carryall built for laptops, books, and daily errands.</p>
+            </div>
+            <button onclick="loadPreset('tote')" class="mt-4 w-full py-2.5 rounded-xl bg-cream hover:bg-denim hover:text-white text-denim font-bold text-xs transition">
+              Customize This Style →
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 4: Multi-Purpose Utility Pouch -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-denim/10 flex flex-col">
+          <div class="h-44 bg-cream-dark flex items-center justify-center p-4 relative">
+            <svg viewBox="0 0 200 130" class="w-40 h-26">
+              <rect x="30" y="30" width="140" height="75" rx="12" fill="#3B6998" stroke="#0F3D5E" stroke-width="3"/>
+              <line x1="35" y1="42" x2="165" y2="42" stroke="#E2E8F0" stroke-width="3"/>
+              <circle cx="100" cy="72" r="14" fill="none" stroke="#8BC34A" stroke-width="2.5" stroke-dasharray="4 2"/>
+              <circle cx="100" cy="72" r="6" fill="#FDE047"/>
+            </svg>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start">
+                <h3 class="font-bold text-denim text-lg">Gusseted Utility Pouch</h3>
+                <span class="font-extrabold text-eco text-base">৳210</span>
+              </div>
+              <p class="text-xs text-slate-500 mt-1">22 × 15 cm • Hand-Painted Mandala • Brass Zip</p>
+              <p class="text-xs text-slate-600 mt-2.5">Boxed bottom organizer for chargers, cosmetics, or art supplies.</p>
+            </div>
+            <button onclick="loadPreset('pouch')" class="mt-4 w-full py-2.5 rounded-xl bg-cream hover:bg-denim hover:text-white text-denim font-bold text-xs transition">
+              Customize This Style →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Live Bag Customizer -->
+  <section id="customizer" class="py-16 bg-white border-b border-denim/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-eco">Co-Create Your Product</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-denim mt-1">Interactive Bag Customizer</h2>
+        <p class="text-sm text-slate-600 mt-2">
+          Select silhouette, denim wash, artisan artwork, zipper &amp; hardware, or activate <strong>BYOJ (Bring Your Own Jeans)</strong> to watch the preview and price update live.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Left: Live Visual Preview Canvas -->
+        <div class="lg:col-span-5 lg:sticky lg:top-24 bg-cream rounded-3xl p-6 sm:p-8 border border-denim/15 shadow-inner">
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-denim bg-white px-3 py-1 rounded-full shadow-sm">Live Studio Preview</span>
+            <span id="previewDimensions" class="text-xs font-semibold text-slate-500">20 × 8 cm</span>
+          </div>
+
+          <!-- Dynamic SVG Bag Stage -->
+          <div class="bg-white rounded-2xl h-72 flex items-center justify-center p-4 shadow-sm border border-denim/10 relative overflow-hidden">
+            <svg id="liveBagSvg" viewBox="0 0 300 240" class="w-full h-full max-w-[270px] transition-all duration-300">
+              <!-- Handle Layer -->
+              <g id="svgHandleLayer"></g>
+              <!-- Main Bag Body Layer -->
+              <g id="svgBodyLayer"></g>
+              <!-- Decorative Art / Trim Layer -->
+              <g id="svgArtLayer"></g>
+              <!-- Zipper & Button Hardware Layer -->
+              <g id="svgHardwareLayer"></g>
+              <!-- Custom Name Patch -->
+              <g id="svgLabelLayer"></g>
+            </svg>
+          </div>
+
+          <!-- Live Price & Eco Summary Box -->
+          <div class="mt-5 bg-denim text-white rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <div>
+                <p class="text-xs text-cream/75 uppercase tracking-wider">Estimated Total</p>
+                <p class="text-3xl font-extrabold" id="livePriceDisplay">৳150</p>
+              </div>
+              <div class="text-right">
+                <span id="discountBadge" class="hidden inline-block bg-lime-400 text-denim-dark text-[11px] font-extrabold px-2.5 py-1 rounded-full">
+                  BYOJ 20% SAVED
+                </span>
+                <p class="text-xs text-cream/80 mt-1" id="tierTag">Standard Custom Tier</p>
+              </div>
+            </div>
+
+            <div class="text-xs text-cream/90 bg-white/10 rounded-xl p-3 flex items-center justify-between">
+              <span>🌿 Eco Impact: <strong>1.4 kg</strong> waste prevented</span>
+              <span>💧 <strong>2,100 L</strong> water saved</span>
+            </div>
+
+            <button onclick="openOrderModal()" class="w-full py-3.5 rounded-xl bg-eco hover:bg-eco-light text-white font-extrabold text-sm shadow-lg transition">
+              Confirm Custom Design &amp; Generate Receipt
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Customization Controls -->
+        <div class="lg:col-span-7 bg-cream/60 rounded-3xl p-6 sm:p-8 border border-denim/10 space-y-6">
+
+          <!-- Step 1: Bag Silhouette -->
+          <div>
+            <label class="block text-sm font-extrabold text-denim mb-2.5">1. Choose Bag Type &amp; Size</label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="bagTypeGroup">
+              <button type="button" data-val="pencil" data-price="120" data-dim="20 × 8 cm" class="opt-btn active-opt p-3 rounded-xl border text-left transition">
+                <span class="block font-bold text-xs">Pencil Case</span>
+                <span class="block text-[11px] opacity-75">Base ৳120</span>
+              </button>
+              <button type="button" data-val="pouch" data-price="180" data-dim="22 × 15 cm" class="opt-btn p-3 rounded-xl border text-left transition">
+                <span class="block font-bold text-xs">Utility Pouch</span>
+                <span class="block text-[11px] opacity-75">Base ৳180</span>
+              </button>
+              <button type="button" data-val="handbag" data-price="280" data-dim="25 × 18 cm" class="opt-btn p-3 rounded-xl border text-left transition">
+                <span class="block font-bold text-xs">Small Hand Bag</span>
+                <span class="block text-[11px] opacity-75">Base ৳280</span>
+              </button>
+              <button type="button" data-val="tote" data-price="340" data-dim="35 × 40 cm" class="opt-btn p-3 rounded-xl border text-left transition">
+                <span class="block font-bold text-xs">Carry Tote</span>
+                <span class="block text-[11px] opacity-75">Base ৳340</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 2: Outer Fabric & Denim Wash -->
+          <div>
+            <label class="block text-sm font-extrabold text-denim mb-2.5">2. Select Upcycled Fabric &amp; Shade</label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="fabricGroup">
+              <button type="button" data-val="classic" data-color="#1B4F72" data-extra="0" class="opt-btn active-opt p-3 rounded-xl border text-left transition flex items-center gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-[#1B4F72] shrink-0 border border-white"></span>
+                <div>
+                  <span class="block font-bold text-xs">Classic Indigo</span>
+                  <span class="block text-[10px] opacity-75">+৳0</span>
+                </div>
+              </button>
+              <button type="button" data-val="light" data-color="#5D8AA8" data-extra="0" class="opt-btn p-3 rounded-xl border text-left transition flex items-center gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-[#5D8AA8] shrink-0 border border-white"></span>
+                <div>
+                  <span class="block font-bold text-xs">Light Wash</span>
+                  <span class="block text-[10px] opacity-75">+৳0</span>
+                </div>
+              </button>
+              <button type="button" data-val="dark" data-color="#0B253A" data-extra="15" class="opt-btn p-3 rounded-xl border text-left transition flex items-center gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-[#0B253A] shrink-0 border border-white"></span>
+                <div>
+                  <span class="block font-bold text-xs">Raw Dark Navy</span>
+                  <span class="block text-[10px] opacity-75">+৳15</span>
+                </div>
+              </button>
+              <button type="button" data-val="patchwork" data-color="#2E5B88" data-extra="30" class="opt-btn p-3 rounded-xl border text-left transition flex items-center gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-gradient-to-tr from-[#0F3D5E] via-[#6F96B3] to-[#C2B280] shrink-0 border border-white"></span>
+                <div>
+                  <span class="block font-bold text-xs">Denim-Jute Patch</span>
+                  <span class="block text-[10px] opacity-75">+৳30</span>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 3: Decorative Art & Trims -->
+          <div>
+            <label class="block text-sm font-extrabold text-denim mb-2.5">3. Artisan Decoration &amp; Trims</label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="artGroup">
+              <button type="button" data-val="plain" data-extra="0" class="opt-btn active-opt p-3 rounded-xl border text-left transition">
+                <span class="block font-bold text-xs">Minimal Stitch</span>
+                <span class="block text-[11px] opacity-75">+৳0</span>
+              </button>
+              <button type="button" data-val="floral" data-extra="30" class="opt-btn p-3 rounded-xl border text-left transition">
+                <span class="block font-bold text-xs">Floral Painting</span>
+                <span class="block text-[11px] opacity-75">+৳30</span>
+              </button>
+              <button type="button" data-val="mandala" data-extra="40" class="opt-btn p-3 rounded-xl border text-left transition">
+                <span class="block font-bold text-xs">Mandala Art</span>
+                <span class="block text-[11px] opacity-75">+৳40</span>
+              </button>
+              <button type="button" data-val="lace" data-extra="45" class="opt-btn p-3 rounded-xl border text-left transition">
+                <span class="block font-bold text-xs">Lace &amp; Sequins</span>
+                <span class="block text-[11px] opacity-75">+৳45</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 4: Zipper & Button Hardware -->
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-extrabold text-denim mb-2">4. Zipper &amp; Closure</label>
+              <select id="zipSelect" onchange="updateCustomizer()" class="w-full rounded-xl border border-denim/20 bg-white px-3.5 py-2.5 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-denim">
+                <option value="silver" data-extra="0">Silver Metal Zip (+৳0)</option>
+                <option value="brass" data-extra="15">Antique Brass Metal Zip (+৳15)</option>
+                <option value="nylon" data-extra="0">Eco Nylon Coil Zip (+৳0)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-extrabold text-denim mb-2">5. Button &amp; Handle Hardware</label>
+              <select id="hardwareSelect" onchange="updateCustomizer()" class="w-full rounded-xl border border-denim/20 bg-white px-3.5 py-2.5 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-denim">
+                <option value="coconut" data-extra="0">Coconut Shell Button + Cotton Rope (+৳0)</option>
+                <option value="snap" data-extra="15">Metal Snap + Decorative Chain (+৳15)</option>
+                <option value="jute" data-extra="10">Wood Button + Braided Jute Strap (+৳10)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Step 6: Custom Name & Circular Discounts -->
+          <div class="grid sm:grid-cols-2 gap-4 pt-2 border-t border-denim/10">
+            <div>
+              <label class="block text-xs font-extrabold text-denim mb-1.5">Custom Name / Patch Text (Free)</label>
+              <input id="customTextInput" type="text" maxlength="12" placeholder="e.g. MAYAN / Your Name" oninput="updateCustomizer()" class="w-full rounded-xl border border-denim/20 bg-white px-3.5 py-2 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-denim" />
+            </div>
+            <div class="flex flex-col justify-center gap-2">
+              <label class="inline-flex items-center gap-2.5 cursor-pointer bg-eco-soft/80 px-3 py-2 rounded-xl border border-eco/20">
+                <input id="byojToggle" type="checkbox" onchange="updateCustomizer()" class="rounded text-eco focus:ring-eco w-4 h-4" />
+                <span class="text-xs font-bold text-eco">BYOJ: Supply My Own Jeans (-20%)</span>
+              </label>
+              <label class="inline-flex items-center gap-2.5 cursor-pointer bg-white px-3 py-1.5 rounded-xl border border-denim/15">
+                <input id="studentToggle" type="checkbox" onchange="updateCustomizer()" class="rounded text-denim focus:ring-denim w-4 h-4" />
+                <span class="text-xs font-semibold text-denim">Student ID Discount (-10%)</span>
+              </label>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Two-Way Raw Material & BYOJ Portal -->
+  <section id="circular" class="py-16 bg-cream">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <span class="text-xs font-bold uppercase tracking-widest text-eco">Circular Supply Chain</span>
+        <h2 class="text-3xl font-extrabold text-denim mt-1">Contribute Old Denim or Start a BYOJ Order</h2>
+        <p class="text-sm text-slate-600 mt-2">
+          Have worn-out jeans taking up closet space? Send them to us for cash/store credit, or turn your favorite pair into a custom bag.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-md border border-denim/10 overflow-hidden">
+        <!-- Tabs -->
+        <div class="grid grid-cols-2 border-b border-denim/10">
+          <button type="button" id="tabDonateBtn" onclick="switchCircularTab('donate')" class="py-4 text-xs sm:text-sm font-extrabold bg-denim text-white transition">
+            1. Sell / Donate Old Denim (Raw Material)
+          </button>
+          <button type="button" id="tabByojBtn" onclick="switchCircularTab('byoj')" class="py-4 text-xs sm:text-sm font-extrabold bg-cream-dark text-denim transition">
+            2. Bring-Your-Own-Jeans (BYOJ Transformation)
+          </button>
+        </div>
+
+        <form onsubmit="handleCircularSubmit(event)" class="p-6 sm:p-8 space-y-5">
+          <div id="circularBanner" class="bg-eco-soft text-eco text-xs font-semibold p-3.5 rounded-xl">
+            ♻️ Earn <strong>৳40–৳80</strong> per usable pair of denim jeans or redeem a <strong>25% MAYAN Voucher</strong>!
+          </div>
+
+          <div class="grid sm:grid-cols-3 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-denim mb-1">Full Name</label>
+              <input type="text" required placeholder="Enter your name" class="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-denim" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-denim mb-1">Phone / WhatsApp</label>
+              <input type="tel" required placeholder="01XXXXXXXXX" class="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-denim" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-denim mb-1">Quantity (Pairs of Jeans)</label>
+              <input type="number" min="1" value="2" required class="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-denim" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-denim mb-1" id="rewardLabel">Preferred Reward Option</label>
+              <select id="rewardSelect" class="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs font-semibold text-slate-700">
+                <option>25% Discount Coupon on Next Bag</option>
+                <option>Direct Cash / Mobile Wallet Payout</option>
+                <option>Free Eco-Donation (Support Women Artisans)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-denim mb-1">Pickup / Drop-off Location</label>
+              <input type="text" required placeholder="Area / Street Address" class="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-denim" />
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2">
+            <span class="text-xs text-slate-500">Quality check &amp; doorstep pickup within 48 hours.</span>
+            <button type="submit" class="bg-eco hover:bg-eco-light text-white font-bold text-xs sm:text-sm px-6 py-3 rounded-xl shadow transition">
+              Submit Denim Request
+            </button>
+          </div>
+
+          <div id="circularSuccess" class="hidden bg-denim text-white text-xs p-4 rounded-xl font-medium">
+            ✅ Thank you! Your circular denim request has been logged. Our collection team will reach out via WhatsApp shortly.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-denim-dark text-cream/85 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div class="flex items-center gap-3">
+        <span class="font-extrabold tracking-widest text-white text-base">MAYAN</span>
+        <span>•</span>
+        <span>You Are The Reason Behind My Second Life</span>
+      </div>
+      <p class="text-cream/60">Handcrafted Sustainable Accessories • Circular Fashion Prototype</p>
+    </div>
+  </footer>
+
+  <!-- Order & Green Impact Receipt Modal -->
+  <div id="orderModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-denim/15 space-y-5 animate-fadeIn">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <div>
+          <span class="text-[10px] font-extrabold uppercase tracking-widest text-eco">Order &amp; Impact Certificate</span>
+          <h3 class="text-xl font-extrabold text-denim">MAYAN Custom Bag Summary</h3>
+        </div>
+        <button onclick="closeOrderModal()" class="w-8 h-8 rounded-full bg-cream text-denim font-bold hover:bg-denim hover:text-white transition">✕</button>
+      </div>
+
+      <div id="receiptDetails" class="bg-cream rounded-2xl p-4 text-xs space-y-2 text-slate-700"></div>
+
+      <div class="bg-eco-soft border border-eco/20 rounded-2xl p-4 text-xs text-eco space-y-1">
+        <p class="font-extrabold">🌍 Verified Environmental Impact:</p>
+        <p>• Diverted <strong>~1.5 kg</strong> of discarded denim from landfills.</p>
+        <p>• Saved <strong>~2,100 liters</strong> of freshwater vs. virgin cotton denim.</p>
+        <p>• Directly supports home-based women artisans.</p>
+      </div>
+
+      <div class="flex gap-3">
+        <button onclick="closeOrderModal()" class="flex-1 py-3 rounded-xl bg-denim text-white font-bold text-xs hover:bg-denim-dark transition">
+          Done &amp; Continue Exploring
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // State for Customizer
+    const state = {
+      type: 'pencil',
+      basePrice: 120,
+      dim: '20 × 8 cm',
+      fabric: 'classic',
+      color: '#1B4F72',
+      fabricExtra: 0,
+      art: 'plain',
+      artExtra: 0,
+      zip: 'silver',
+      zipExtra: 0,
+      hardware: 'coconut',
+      hardwareExtra: 0,
+      label: 'MAYAN',
+      byoj: false,
+      student: false
+    };
+
+    // Styling helper for button groups
+    function bindButtonGroup(groupId, callback) {
+      const group = document.getElementById(groupId);
+      const buttons = group.querySelectorAll('button');
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          buttons.forEach(b => b.classList.remove('active-opt'));
+          btn.classList.add('active-opt');
+          callback(btn);
+          updateCustomizer();
+        });
+      });
+    }
+
+    // Apply active styles dynamically
+    const styleSheet = document.createElement('style');
+    styleSheet.innerHTML = `
+      .opt-btn { background: #ffffff; border-color: rgba(15, 61, 94, 0.15); color: #1e293b; }
+      .opt-btn:hover { border-color: #0F3D5E; }
+      .active-opt { background: #0F3D5E !important; border-color: #0F3D5E !important; color: #ffffff !important; box-shadow: 0 4px 12px rgba(15,61,94,0.18); }
+    `;
+    document.head.appendChild(styleSheet);
+
+    bindButtonGroup('bagTypeGroup', btn => {
+      state.type = btn.dataset.val;
+      state.basePrice = Number(btn.dataset.price);
+      state.dim = btn.dataset.dim;
+    });
+
+    bindButtonGroup('fabricGroup', btn => {
+      state.fabric = btn.dataset.val;
+      state.color = btn.dataset.color;
+      state.fabricExtra = Number(btn.dataset.extra);
+    });
+
+    bindButtonGroup('artGroup', btn => {
+      state.art = btn.dataset.val;
+      state.artExtra = Number(btn.dataset.extra);
+    });
+
+    function loadPreset(type) {
+      const btn = document.querySelector(`#bagTypeGroup button[data-val="${type}"]`);
+      if (btn) btn.click();
+      document.getElementById('customizer').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function updateCustomizer() {
+      const zipEl = document.getElementById('zipSelect');
+      const hwEl = document.getElementById('hardwareSelect');
+      state.zip = zipEl.value;
+      state.zipExtra = Number(zipEl.selectedOptions[0].dataset.extra);
+      state.hardware = hwEl.value;
+      state.hardwareExtra = Number(hwEl.selectedOptions[0].dataset.extra);
+
+      const rawLabel = document.getElementById('customTextInput').value.trim();
+      state.label = rawLabel ? rawLabel.toUpperCase() : 'MAYAN';
+      state.byoj = document.getElementById('byojToggle').checked;
+      state.student = document.getElementById('studentToggle').checked;
+
+      // Calculate Price
+      let subtotal = state.basePrice + state.fabricExtra + state.artExtra + state.zipExtra + state.hardwareExtra;
+      let discountRate = 0;
+      if (state.byoj) discountRate += 0.20;
+      if (state.student) discountRate += 0.10;
+      const finalPrice = Math.round(subtotal * (1 - discountRate));
+
+      document.getElementById('livePriceDisplay').textContent = `৳${finalPrice}`;
+      document.getElementById('previewDimensions').textContent = state.dim;
+
+      const badge = document.getElementById('discountBadge');
+      if (discountRate > 0) {
+        badge.classList.remove('hidden');
+        badge.textContent = `${Math.round(discountRate * 100)}% DISCOUNT APPLIED`;
+      } else {
+        badge.classList.add('hidden');
+      }
+
+      const tierTag = document.getElementById('tierTag');
+      if (finalPrice <= 145) tierTag.textContent = 'Basic Student Tier';
+      else if (finalPrice <= 240) tierTag.textContent = 'Standard Custom Tier';
+      else tierTag.textContent = 'Premium Artisan Tier';
+
+      renderBagSvg();
+    }
+
+    function renderBagSvg() {
+      const bodyLayer = document.getElementById('svgBodyLayer');
+      const handleLayer = document.getElementById('svgHandleLayer');
+      const artLayer = document.getElementById('svgArtLayer');
+      const hwLayer = document.getElementById('svgHardwareLayer');
+      const labelLayer = document.getElementById('svgLabelLayer');
+
+      const fill = state.color;
+      const zipColor = state.zip === 'brass' ? '#D4AF37' : (state.zip === 'silver' ? '#E2E8F0' : '#94A3B8');
+      const strapColor = state.hardware === 'snap' ? '#CBD5E1' : (state.hardware === 'jute' ? '#C2A378' : '#E5DEC9');
+      const strokeDash = state.art === 'lace' ? '6 4' : '4 3';
+      const borderColor = state.art === 'lace' ? '#F8FAFC' : 'rgba(255,255,255,0.45)';
+
+      handleLayer.innerHTML = '';
+      artLayer.innerHTML = '';
+      hwLayer.innerHTML = '';
+      labelLayer.innerHTML = '';
+
+      if (state.type === 'pencil') {
+        bodyLayer.innerHTML = `
+          <rect x="35" y="75" width="230" height="90" rx="22" fill="${fill}" stroke="#09273D" stroke-width="3"/>
+          <rect x="43" y="83" width="214" height="74" rx="16" fill="none" stroke="${borderColor}" stroke-width="2" stroke-dasharray="${strokeDash}"/>
+        `;
+        hwLayer.innerHTML = `
+          <line x1="48" y1="92" x2="252" y2="92" stroke="${zipColor}" stroke-width="4" stroke-dasharray="5 3"/>
+          <rect x="220" y="86" width="16" height="12" rx="3" fill="${zipColor}"/>
+        `;
+        labelLayer.innerHTML = `
+          <rect x="55" y="122" width="68" height="22" rx="5" fill="#F5F2EB"/>
+          <text x="89" y="136" font-size="9" font-weight="800" fill="#0F3D5E" text-anchor="middle">${state.label}</text>
+        `;
+      } else if (state.type === 'pouch') {
+        bodyLayer.innerHTML = `
+          <rect x="55" y="55" width="190" height="130" rx="18" fill="${fill}" stroke="#09273D" stroke-width="3"/>
+          <rect x="63" y="63" width="174" height="114" rx="13" fill="none" stroke="${borderColor}" stroke-width="2" stroke-dasharray="${strokeDash}"/>
+        `;
+        hwLayer.innerHTML = `
+          <line x1="65" y1="74" x2="235" y2="74" stroke="${zipColor}" stroke-width="4"/>
+          <circle cx="222" cy="74" r="6" fill="${zipColor}"/>
+        `;
+        labelLayer.innerHTML = `
+          <rect x="112" y="146" width="76" height="22" rx="5" fill="#F5F2EB"/>
+          <text x="150" y="160" font-size="9" font-weight="800" fill="#0F3D5E" text-anchor="middle">${state.label}</text>
+        `;
+      } else if (state.type === 'handbag') {
+        handleLayer.innerHTML = `
+          <path d="M85 65 C85 20, 215 20, 215 65" fill="none" stroke="${strapColor}" stroke-width="6" stroke-dasharray="${state.hardware === 'snap' ? '6 4' : '0'}"/>
+        `;
+        bodyLayer.innerHTML = `
+          <rect x="65" y="60" width="170" height="135" rx="22" fill="${fill}" stroke="#09273D" stroke-width="3"/>
+          <path d="M65 82 Q150 135 235 82 L235 66 Q150 58 65 66 Z" fill="#0B2E48" stroke="${borderColor}" stroke-width="2.5" stroke-dasharray="${strokeDash}"/>
+        `;
+        hwLayer.innerHTML = `
+          <circle cx="150" cy="100" r="10" fill="${state.hardware === 'coconut' ? '#78350F' : zipColor}" stroke="#F5F2EB" stroke-width="2"/>
+        `;
+        labelLayer.innerHTML = `
+          <rect x="112" y="162" width="76" height="20" rx="5" fill="#F5F2EB"/>
+          <text x="150" y="175" font-size="9" font-weight="800" fill="#0F3D5E" text-anchor="middle">${state.label}</text>
+        `;
+      } else if (state.type === 'tote') {
+        handleLayer.innerHTML = `
+          <path d="M105 68 C105 18, 195 18, 195 68" fill="none" stroke="${strapColor}" stroke-width="8" stroke-linecap="round"/>
+        `;
+        bodyLayer.innerHTML = `
+          <rect x="75" y="65" width="150" height="145" rx="10" fill="${fill}" stroke="#09273D" stroke-width="3"/>
+          <rect x="105" y="102" width="90" height="65" rx="6" fill="rgba(255,255,255,0.08)" stroke="${borderColor}" stroke-width="2" stroke-dasharray="${strokeDash}"/>
+        `;
+        labelLayer.innerHTML = `
+          <rect x="114" y="176" width="72" height="20" rx="4" fill="#F5F2EB"/>
+          <text x="150" y="189" font-size="9" font-weight="800" fill="#0F3D5E" text-anchor="middle">${state.label}</text>
+        `;
+      }
+
+      // Patchwork overlay if selected
+      if (state.fabric === 'patchwork') {
+        artLayer.innerHTML += `<rect x="165" y="95" width="48" height="42" rx="4" fill="#C2A378" opacity="0.55" stroke="#F5F2EB" stroke-dasharray="3 2"/>`;
+      }
+
+      // Decorative Art overlays
+      if (state.art === 'floral') {
+        artLayer.innerHTML += `
+          <g transform="translate(185, 125)">
+            <circle cx="0" cy="-9" r="6" fill="#F472B6"/>
+            <circle cx="9" cy="0" r="6" fill="#F472B6"/>
+            <circle cx="0" cy="9" r="6" fill="#F472B6"/>
+            <circle cx="-9" cy="0" r="6" fill="#F472B6"/>
+            <circle cx="0" cy="0" r="5" fill="#FACC15"/>
+          </g>
+        `;
+      } else if (state.art === 'mandala') {
+        artLayer.innerHTML += `
+          <g transform="translate(185, 125)">
+            <circle cx="0" cy="0" r="18" fill="none" stroke="#8BC34A" stroke-width="2.5" stroke-dasharray="4 2"/>
+            <circle cx="0" cy="0" r="11" fill="none" stroke="#FDE047" stroke-width="2"/>
+            <circle cx="0" cy="0" r="4" fill="#FFFFFF"/>
+          </g>
+        `;
+      } else if (state.art === 'lace') {
+        artLayer.innerHTML += `
+          <circle cx="95" cy="145" r="4" fill="#E2E8F0"/>
+          <circle cx="130" cy="145" r="4" fill="#E2E8F0"/>
+          <circle cx="165" cy="145" r="4" fill="#E2E8F0"/>
+          <circle cx="200" cy="145" r="4" fill="#E2E8F0"/>
+        `;
+      }
+    }
+
+    // Catalogue Front/Back View Toggle
+    let isFrontView = true;
+    function toggleFlapView() {
+      isFrontView = !isFrontView;
+      const btn = document.getElementById('flapViewBtn');
+      const svg = document.getElementById('flapPreviewSvg');
+      if (isFrontView) {
+        btn.textContent = 'Front View ↻';
+        svg.innerHTML = `
+          <rect x="30" y="25" width="120" height="95" rx="18" fill="#2E5B88" stroke="#CBD5E1" stroke-width="4" stroke-dasharray="5 3"/>
+          <path d="M30 40 Q90 85 150 40 L150 28 Q90 22 30 28 Z" fill="#1E4268" stroke="#E2E8F0" stroke-width="3" stroke-dasharray="4 2"/>
+          <circle cx="90" cy="54" r="9" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+          <circle cx="90" cy="54" r="3.5" fill="#78350F"/>
+          <circle cx="55" cy="96" r="4" fill="#E2E8F0"/>
+          <circle cx="78" cy="96" r="4" fill="#E2E8F0"/>
+          <circle cx="102" cy="96" r="4" fill="#E2E8F0"/>
+          <circle cx="125" cy="96" r="4" fill="#E2E8F0"/>
+        `;
+      } else {
+        btn.textContent = 'Back View ↻';
+        svg.innerHTML = `
+          <rect x="30" y="25" width="120" height="95" rx="18" fill="#2E5B88" stroke="#CBD5E1" stroke-width="4" stroke-dasharray="5 3"/>
+          <line x1="38" y1="36" x2="142" y2="36" stroke="#CBD5E1" stroke-width="3"/>
+          <circle cx="65" cy="65" r="4.5" fill="#D97706"/>
+          <circle cx="90" cy="65" r="4.5" fill="#F8FAFC"/>
+          <circle cx="115" cy="65" r="4.5" fill="#F8FAFC"/>
+        `;
+      }
+    }
+
+    // Circular Portal Tabs
+    function switchCircularTab(mode) {
+      const donateBtn = document.getElementById('tabDonateBtn');
+      const byojBtn = document.getElementById('tabByojBtn');
+      const banner = document.getElementById('circularBanner');
+      const rewardLabel = document.getElementById('rewardLabel');
+      const rewardSelect = document.getElementById('rewardSelect');
+
+      if (mode === 'donate') {
+        donateBtn.className = 'py-4 text-xs sm:text-sm font-extrabold bg-denim text-white transition';
+        byojBtn.className = 'py-4 text-xs sm:text-sm font-extrabold bg-cream-dark text-denim transition';
+        banner.innerHTML = '♻️ Earn <strong>৳40–৳80</strong> per usable pair of denim jeans or redeem a <strong>25% MAYAN Voucher</strong>!';
+        rewardLabel.textContent = 'Preferred Reward Option';
+        rewardSelect.innerHTML = `
+          <option>25% Discount Coupon on Next Bag</option>
+          <option>Direct Cash / Mobile Wallet Payout</option>
+          <option>Free Eco-Donation (Support Women Artisans)</option>
+        `;
+      } else {
+        byojBtn.className = 'py-4 text-xs sm:text-sm font-extrabold bg-eco text-white transition';
+        donateBtn.className = 'py-4 text-xs sm:text-sm font-extrabold bg-cream-dark text-denim transition';
+        banner.innerHTML = '👖 <strong>Bring-Your-Own-Jeans (BYOJ):</strong> Send your personal denim and get <strong>20% OFF</strong> crafting any custom bag from it!';
+        rewardLabel.textContent = 'Target Bag to Craft';
+        rewardSelect.innerHTML = `
+          <option>Pencil Case (From My Jeans)</option>
+          <option>Small Hand Bag (From My Jeans)</option>
+          <option>Everyday Carry Tote (From My Jeans)</option>
+        `;
+      }
+    }
+
+    function handleCircularSubmit(e) {
+      e.preventDefault();
+      document.getElementById('circularSuccess').classList.remove('hidden');
+    }
+
+    // Order Receipt Modal
+    function openOrderModal() {
+      const total = document.getElementById('livePriceDisplay').textContent;
+      const details = document.getElementById('receiptDetails');
+      details.innerHTML = `
+        <div class="flex justify-between"><span class="font-semibold">Bag Silhouette:</span><span class="font-bold uppercase">${state.type} (${state.dim})</span></div>
+        <div class="flex justify-between"><span class="font-semibold">Fabric / Wash:</span><span class="font-bold capitalize">${state.fabric} Denim</span></div>
+        <div class="flex justify-between"><span class="font-semibold">Art &amp; Finish:</span><span class="font-bold capitalize">${state.art}</span></div>
+        <div class="flex justify-between"><span class="font-semibold">Zipper &amp; Hardware:</span><span class="font-bold capitalize">${state.zip} / ${state.hardware}</span></div>
+        <div class="flex justify-between"><span class="font-semibold">Custom Patch Text:</span><span class="font-bold">${state.label}</span></div>
+        <div class="flex justify-between"><span class="font-semibold">Material Source:</span><span class="font-bold">${state.byoj ? 'Customer BYOJ (-20%)' : 'MAYAN Recycled Stock'}</span></div>
+        <div class="border-t border-denim/15 pt-2 mt-2 flex justify-between text-sm text-denim">
+          <span class="font-extrabold">Final Payable Price:</span>
+          <span class="font-extrabold text-eco">${total}</span>
+        </div>
+      `;
+      document.getElementById('orderModal').classList.remove('hidden');
+    }
+
+    function closeOrderModal() {
+      document.getElementById('orderModal').classList.add('hidden');
+    }
+
+    // Initialize default state
+    updateCustomizer();
+  </script>
+</body>
+</html>
